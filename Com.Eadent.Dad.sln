@@ -1,0 +1,26 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio 2012
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Com.Eadent.Dad", "Com.Eadent.Dad\Com.Eadent.Dad.csproj", "{1F0566AD-AC60-49C6-8D12-526670797738}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Com.Eadent.Dad.Android", "Android\Com.Eadent.Dad.Android.csproj", "{AF93B877-D8AD-443D-8651-EC4456570019}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{1F0566AD-AC60-49C6-8D12-526670797738}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1F0566AD-AC60-49C6-8D12-526670797738}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1F0566AD-AC60-49C6-8D12-526670797738}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1F0566AD-AC60-49C6-8D12-526670797738}.Release|Any CPU.Build.0 = Release|Any CPU
+		{AF93B877-D8AD-443D-8651-EC4456570019}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AF93B877-D8AD-443D-8651-EC4456570019}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AF93B877-D8AD-443D-8651-EC4456570019}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AF93B877-D8AD-443D-8651-EC4456570019}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(MonoDevelopProperties) = preSolution
+		StartupItem = Android\Com.Eadent.Dad.Android.csproj
+	EndGlobalSection
+EndGlobal
